@@ -28,7 +28,7 @@ ARG BASE_IMAGE=slim
 ARG BUILD_IMAGE=slim
 
 # uv binary, pinned by digest (multi-arch index of ghcr.io/astral-sh/uv:0.13.7).
-FROM ghcr.io/astral-sh/uv:0.13.7@sha256:96f40d3904aad8d0bd010539001d36c8e2188b981e1334471a90c4a1d93bb490 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af AS uv
 
 # Default base for both stages (Debian 13 "trixie", Python 3.13), pinned by digest. It is a named
 # stage so `BASE_IMAGE=slim` resolves to it without any registry round trip and so Dependabot
